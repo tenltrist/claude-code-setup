@@ -1,0 +1,5 @@
+# 排除可能含 token 的文件
+.token
+*.token
+*backup*.json
+.DS_Store
